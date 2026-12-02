@@ -1,0 +1,4 @@
+# build trees and outputs produced by mayhem/build.sh
+/build/
+/build-test/
+/bin/

@@ -1,0 +1,8 @@
+project: savantenvs/reactos
+target: pefixup
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pefixup/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/pefixup --kernelmodedriver --section:.text=.code,RE @@
+    timeout: 10

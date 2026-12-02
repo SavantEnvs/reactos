@@ -1,0 +1,10 @@
+; File generated automatically, do not edit!
+
+NAME fuzz.dll
+
+EXPORTS
+ Foo @1
+ Bar @3
+ Baz @4
+ Qux=Quux @2 NONAME
+ Data @5 DATA

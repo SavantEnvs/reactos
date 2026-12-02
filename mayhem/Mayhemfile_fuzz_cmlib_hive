@@ -1,0 +1,9 @@
+project: savantenvs/reactos
+target: fuzz_cmlib_hive
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cmlib_hive/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_cmlib_hive
+    libfuzzer: true
+    timeout: 10
