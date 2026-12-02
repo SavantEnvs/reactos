@@ -1,0 +1,9 @@
+project: savantenvs/reactos
+target: kbdtool
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/kbdtool/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/kbdtool -n input.klc
+    filepath: input.klc
+    timeout: 10

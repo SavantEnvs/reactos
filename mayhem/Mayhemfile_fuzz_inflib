@@ -1,0 +1,9 @@
+project: savantenvs/reactos
+target: fuzz_inflib
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_inflib/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_inflib
+    libfuzzer: true
+    timeout: 10
