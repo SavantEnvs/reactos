@@ -1,0 +1,7 @@
+[Version]
+Signature="$Windows NT$"
+
+[AddReg]
+HKLM,"SOFTWARE\ReactOS\Fuzz","Value",0x00010001,1
+HKLM,"SOFTWARE\ReactOS\Fuzz","Name",0x00000000,"hello"
+HKLM,"SOFTWARE\ReactOS","Bin",0x00000001,01,02,03

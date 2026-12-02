@@ -1,0 +1,9 @@
+project: savantenvs/reactos
+target: mkhive
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mkhive/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/mkhive -h:SOFTWARE,SYSTEM,DEFAULT -d:. input.inf
+    filepath: input.inf
+    timeout: 10
