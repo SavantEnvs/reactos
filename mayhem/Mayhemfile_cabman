@@ -1,0 +1,8 @@
+project: savantenvs/reactos
+target: cabman
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cabman/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/cabman -E @@
+    timeout: 10

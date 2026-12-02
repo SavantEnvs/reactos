@@ -1,0 +1,8 @@
+project: savantenvs/reactos
+target: fatten
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fatten/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fatten @@ -extract a.txt out.txt
+    timeout: 10
