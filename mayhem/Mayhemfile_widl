@@ -1,0 +1,9 @@
+project: savantenvs/reactos
+target: widl
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/widl/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/widl -h -o out.h input.idl
+    filepath: input.idl
+    timeout: 10

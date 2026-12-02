@@ -1,0 +1,9 @@
+[OPTIONS]
+Compiled file=out.chm
+Contents file=toc.hhc
+Title=Fuzz
+Language=0x409
+
+[FILES]
+.
+/tmp

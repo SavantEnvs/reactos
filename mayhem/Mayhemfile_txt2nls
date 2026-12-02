@@ -1,0 +1,8 @@
+project: savantenvs/reactos
+target: txt2nls
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/txt2nls/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/txt2nls @@ out.nls
+    timeout: 10

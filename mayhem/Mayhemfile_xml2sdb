@@ -1,0 +1,9 @@
+project: savantenvs/reactos
+target: xml2sdb
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/xml2sdb/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/xml2sdb -i input.xml -o /dev/null
+    filepath: input.xml
+    timeout: 10
